@@ -9,6 +9,9 @@ __pycache__/
 
 .env
 
+*.csv
+*.zip
+
 .DS_Store
 ._*
 .Spotlight-V100

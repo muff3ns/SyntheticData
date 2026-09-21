@@ -14,7 +14,7 @@ shasum -a 256 <file>
 
 
 ## AI Declaration
-AI (Claude, Anthropic) Opus 5 was used (september 20.2026) to find the Python library Faker. All code in this repository was written by me.
+AI (Claude, Anthropic) Opus 5 was used (september 20.2026) to find the Python library Faker. All code in `generate_data.py`was written by me, some code in `clean_data.py` was co written with AI Opus 5. 
 
 ## License
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
