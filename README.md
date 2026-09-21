@@ -7,9 +7,11 @@ Public Use Microdata Sample (PUMS) is a open set of sensitive data from The Unit
 ### Data
 The raw data is not included in this repository. It contains individual-level records, and the source may later withdraw or replace it for privacy reasons. Instead, the SHA-256 checksum of each file is listed below, so you can confirm that the file you download is identical to the one used here:
 
-```bash 
-shasum -a 256 <file>
-```
+| File | SHA-256 |
+| --- | --- |
+| `csv_pca.zip` | `d0dbb64b69c778af0ee9e24eec259c1609f923a747b3bddc7d64c40a104c7f90` |
+| `psam_p06.csv` | `79e1693986ea578c79403a0849b2e5e13fdb0ceb210d6312fefd970bd01f32e6` |
+
 
 
 
