@@ -1,5 +1,17 @@
-# Generating Synthetic Data used in ...
+# Generating Synthetic Data based on PUMS metadata and Splitting PUMS data
 Using python 3.12.0
+
+## Data from PUMS
+Public Use Microdata Sample (PUMS) is a open set of sensitive data from The United States Census Bureau. The dataset used in this repo was gathered from [American Community Survey 1-Year Public Use Microdata Sample (PUMS), 2022](https://www.census.gov/programs-surveys/acs/microdata/access.html). This is person-level records from the California person file (`csv_pca.zip`) on the Census Bureau FTP site: variables AGEP, SEX, SCHL, RAC1P, PINCP, MAR, unweighted and can be downloaded from [here](https://www2.census.gov/programs-surveys/acs/data/pums/2022/1-Year/)
+
+### Data
+The raw data is not included in this repository. It contains individual-level records, and the source may later withdraw or replace it for privacy reasons. Instead, the SHA-256 checksum of each file is listed below, so you can confirm that the file you download is identical to the one used here:
+
+```bash 
+shasum -a 256 <file>
+```
+
+
 
 ## AI Declaration
 AI (Claude, Anthropic) Opus 5 was used (september 20.2026) to find the Python library Faker. All code in this repository was written by me.
