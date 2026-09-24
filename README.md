@@ -43,17 +43,7 @@ bash run.sh
 ```
 
 ## Code
-All scripts are in `src/` and read their paths and settings from `config.py`.
-
-| File | What it does |
-| --- | --- |
-| `config.py` | Holds the shared settings: data folder paths, the PUMS columns used, the adult age cutoff, age and income bounds, sample sizes and the random seed. |
-| `verify_raw.py` | Checks the raw PUMS file against the Census record count, prints the codes present in each categorical column, and reports how many values would be clipped. |
-| `verify_cleaned.py` | Checks the cleaned file: counts the rows and confirms that no age or income value lies outside the bounds after clipping. |
-| `clean_data.py` | Filters the raw PUMS file to adults, recodes the columns to `age`, `sex`, `educ`, `race`, `income` and `married`, clips age and income to the bounds, and writes `data/processed/PUMS.csv`. |
-| `make_samples.py` | Shuffles the cleaned dataset with a fixed seed and writes samples of 1000, 5000 and 10000 rows to `data/samples/`, so each smaller sample is contained in each larger one. |
-| `generate_synthetic.py` | Generates a fully synthetic dataset of 1000 rows with Faker, using the same columns, codes and bounds as the cleaned PUMS data, and writes `data/generated/data.csv`. Values are drawn uniformly, so the distribution differs from the real data. |
-| `compare_dataset.py` | Compares the cleaned and the synthetic data: the share of each education code, and summary statistics for income. |
+All scripts are in `src/` and share their settings through `config.py`; `run.sh` runs them in order to verify the raw file, clean it, draw nested samples of 1000, 5000 and 10000 rows with a fixed seed, generate a uniform synthetic dataset with Faker, and compare the two.
 
 ## AI Declaration
 AI (Claude, Anthropic) Opus 5 was used (20. September 2026) to find the Python library Faker. All code in `generate_synthetic.py`, `make_samples.py` and `compare_dataset.py` was written by me. Some code in `clean_data.py` and `config.py` was co-written with AI Opus 5.`verify_cleaned.py` and `verify_raw.py` were written by AI Opus 5. 

@@ -4,9 +4,9 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / 'data'
 
 RAW_DIR = DATA_DIR / 'raw'              # original PUMS files
-GENERATED_DIR = DATA_DIR / 'generated'  # output from generate_data.py
+GENERATED_DIR = DATA_DIR / 'generated'  # output from generate_synthetic.py
 PROCESSED_DIR = DATA_DIR / 'processed'  # output from clean_data.py
-SAMPLES_DIR = DATA_DIR / 'samples'      # output from extract_rows.py
+SAMPLES_DIR = DATA_DIR / 'samples'      # output from make_samples.py
 
 RAW_FILE = RAW_DIR / 'psam_p06.csv'
 CLEANED_FILE = PROCESSED_DIR / 'PUMS.csv'
