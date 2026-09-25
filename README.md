@@ -16,7 +16,7 @@ pip install -r requirements.txt
 ```
 
 ## Data from PUMS
-Public Use Microdata Sample (PUMS) is an open set of sensitive data from The United States Census Bureau. The dataset used in this repo was gathered from [American Community Survey 1-Year Public Use Microdata Sample (PUMS), 2024](https://www.census.gov/programs-surveys/acs/microdata/access.html). This is person-level records from the California person file (`csv_pca.zip`) on the Census Bureau FTP site: variables AGEP, SEX, SCHL, RAC1P, PINCP, MAR, unweighted and can be downloaded from [here](https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/) file date: 2025-12-04 07:00
+Public Use Microdata Sample (PUMS) is public, person-level survey data from the United States Census Bureau, containing sensitive attributes such as income and race. The dataset used in this repo was gathered from [American Community Survey 1-Year Public Use Microdata Sample (PUMS), 2024](https://www.census.gov/programs-surveys/acs/microdata/access.html). It consists of records from the California person file (`csv_pca.zip`) on the Census Bureau FTP site, available [here](https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/), file date 2025-12-04. From this file the variables AGEP, SEX, SCHL, RAC1P, PINCP and MAR were extracted, unweighted.
 
 ### Checksum
 The raw data is not included in this repository. It contains individual-level records, and the source may later withdraw or replace it for privacy reasons. Instead, the SHA-256 checksum of each file is listed below, so you can confirm that the file you download is identical to the one used here:
