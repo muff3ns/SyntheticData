@@ -41,6 +41,17 @@ To run all
 ```bash
 bash run.sh
 ```
+ 
+## Output files
+
+| File | Rows | Source | SHA-256 |
+| --- | --- | --- | --- |
+| `data/samples/PUMS_1000.csv` | 1 000 | ACS PUMS 2024, California | `ab4946b0a6cf10b9797e38267a9487ecab9c2a9a142a389b045d3f3c7083fa6e` |
+| `data/samples/PUMS_5000.csv` | 5 000 | ACS PUMS 2024, California | `46aa450dc36af18991995a062df46855c4b88071034470a72423d12d0b822b3f` |
+| `data/samples/PUMS_10000.csv` | 10 000 | ACS PUMS 2024, California | `4ed1a1c6c81f7874266eb0dea3939ab8cc2cb20d1b7e971edd6b4b7aad59278c` |
+| `data/generated/data.csv` | 1 000 | synthetic, Faker, seed 42 | `5955d065d66a98932b803bb6839335285a072aea994f589183f040892717340a` |
+ 
+These are the files used in the thesis. To check a file, run `shasum -a 256 <file>` and compare with the table.
 
 ## Code
 All scripts are in `src/` and share their settings through `config.py`; `run.sh` runs them in order to verify the raw file, clean it, draw nested samples of 1000, 5000 and 10000 rows with a fixed seed, generate a uniform synthetic dataset with Faker, and compare the two.
