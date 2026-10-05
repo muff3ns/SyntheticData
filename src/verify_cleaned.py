@@ -1,6 +1,6 @@
 import pandas as pd
 
-from config import CLEANED_FILE, AGE_BOUNDS, INCOME_BOUNDS
+from config import CLEANED_FILE, AGE_BOUNDS, INCOME_BOUNDS, EXPECTED_ADULTS
 
 # load the cleaned dataset written by clean_data.py
 df = pd.read_csv(CLEANED_FILE)
@@ -8,6 +8,26 @@ df = pd.read_csv(CLEANED_FILE)
 # --- row count ---
 number_of_rows = len(df)
 print(f'rows: {number_of_rows:,}')
+if number_of_rows == EXPECTED_ADULTS:
+    print('matches the adult count from verify_raw.py')
+else:
+    print(f'MISMATCH: verify_raw.py counted {EXPECTED_ADULTS:,} adults')
+
+# --- binary columns ---
+for column in ['sex', 'married']:
+    values = sorted(df[column].unique().tolist())
+    if values == [0, 1]:
+        print(f'{column}: {values} ok')
+    else:
+        print(f'{column}: {values} UNEXPECTED, should be [0, 1]')
+
+# --- education codes ---
+educ_min = df['educ'].min()
+educ_max = df['educ'].max()
+if educ_min >= 1 and educ_max <= 24:
+    print(f'educ: codes {educ_min} to {educ_max} ok')
+else:
+    print(f'educ: codes {educ_min} to {educ_max} UNEXPECTED, should be 1 to 24')
 
 # --- age bounds ---
 age_low, age_high = AGE_BOUNDS

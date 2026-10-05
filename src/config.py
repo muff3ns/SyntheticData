@@ -14,6 +14,7 @@ GENERATED_FILE = GENERATED_DIR / 'data.csv'
 
 # from the Census Record Counts CSV, California person file
 EXPECTED_RECORDS = 393725
+EXPECTED_ADULTS = 322055 
 
 ACCESS_COLUMNS = ['AGEP', 'SEX', 'SCHL', 'RAC1P', 'PINCP', 'MAR']
 CATEGORICAL_COLUMNS = ['SEX', 'SCHL', 'RAC1P', 'MAR']

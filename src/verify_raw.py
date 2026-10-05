@@ -66,3 +66,7 @@ income_share = (income_below + income_above) / number_of_adults
 print(f'PINCP: min {income_min}, max {income_max}')
 print(f'  {income_below:,} below {income_low}, {income_above:,} above {income_high}, '
       f'{income_share:.2%} of adults would be clipped')
+
+total_income = adults['PINCP'].clip(lower=0).sum()
+clipped_income = adults['PINCP'].clip(lower=0, upper=income_high).sum()
+print(f'income removed by clipping: {1 - clipped_income / total_income:.2%} of total income')
